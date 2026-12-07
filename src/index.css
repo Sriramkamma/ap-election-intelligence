@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+button,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgb(59 130 246 / 45%);
+  outline-offset: 2px;
+}
+
+main section[class*='shadow-lg'],
+main article[class*='shadow-lg'] {
+  transition: box-shadow 180ms ease, transform 180ms ease, border-color 180ms ease;
+}
+
+main section[class*='shadow-lg']:hover,
+main article[class*='shadow-lg']:hover {
+  box-shadow: 0 14px 32px rgb(15 23 42 / 8%);
+}
+
+::selection {
+  background: rgb(59 130 246 / 20%);
+}

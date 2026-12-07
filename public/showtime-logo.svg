@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" role="img" aria-labelledby="title desc">
+  <title id="title">Showtime Consulting</title>
+  <desc id="desc">Showtime Consulting logo with the signature blue and black interlocking circles.</desc>
+  <g transform="translate(6 8)">
+    <circle cx="86" cy="49" r="43" fill="#090B10"/>
+    <circle cx="86" cy="49" r="18" fill="#49B9DE"/>
+    <circle cx="48" cy="87" r="41" fill="#49B9DE"/>
+    <circle cx="48" cy="87" r="18" fill="#090B10"/>
+  </g>
+  <g fill="#090B10" font-family="Arial, Helvetica, sans-serif">
+    <text x="174" y="83" font-size="59" font-weight="800" letter-spacing="-1.7">SHOWTIME</text>
+    <text x="179" y="119" font-size="22" font-weight="700" letter-spacing="8.5">CONSULTING</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Showtime</title>
+  <circle cx="76" cy="39" r="38" fill="#090B10"/>
+  <circle cx="76" cy="39" r="16" fill="#49B9DE"/>
+  <circle cx="39" cy="77" r="36" fill="#49B9DE"/>
+  <circle cx="39" cy="77" r="16" fill="#090B10"/>
+</svg>
